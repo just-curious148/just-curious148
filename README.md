@@ -1,16 +1,4 @@
-# Hard to Vary
+# Builds
 
-I make [Hard to Vary](https://www.youtube.com/@HardToVaryExplained), a YouTube
-channel about the best explanations we have: the ones that are hard to vary.
-
-I pick the questions, shape the
-argument, and lock every script in my own words. A team of Grok Bot agents
-does the production work: writing, fact-checking, art, narration, and
-publishing. I stay in the loop at three approval gates, and at a names and
-pronunciation listen before full narration.
-
-The studio's pipeline, house style, and narration linters are in
-[hard-to-vary](https://github.com/just-curious148/hard-to-vary).
-
-This profile also has a personal site. The Hard to Vary repo is the one to
-look at if you want to see how the work is actually done.
+- **[Space Explorer](https://github.com/just-curious148/space-explorer)** — an iPad-first space science app for kids: ten labs on real physics and NASA data, with pre-recorded narration. I designed and shipped it with a team of Grok Bot agents. [Live demo](https://onyx-sonnet-y283.here.now/) · [repo](https://github.com/just-curious148/space-explorer)
+- **[Hard to Vary](https://github.com/just-curious148/hard-to-vary)** — a faceless YouTube explainer studio I designed and shipped with a team of Grok Bot agents. I pick the questions and lock every script; the repo holds the hashed handoffs, narration linters, and names check that run the production line. [Repo](https://github.com/just-curious148/hard-to-vary) · [channel](https://www.youtube.com/@HardToVaryExplained)
