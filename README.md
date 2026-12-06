@@ -3,7 +3,7 @@
 I make [Hard to Vary](https://www.youtube.com/@HardToVaryExplained), a YouTube
 channel about the best explanations we have: the ones that are hard to vary.
 
-I do not have a formal software background. I pick the questions, shape the
+I pick the questions, shape the
 argument, and lock every script in my own words. A team of Grok Bot agents
 does the production work: writing, fact-checking, art, narration, and
 publishing. I stay in the loop at three approval gates, and at a names and
